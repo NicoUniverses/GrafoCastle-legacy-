@@ -1,0 +1,118 @@
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\GrafoCastle.exe.config
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.exe
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DatabaseGrafoCastle.sdf
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\config.ini
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\Idiomas\espanol.ini
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\GrafoCastle.exe
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\GrafoCastle.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.Charts.v9.2.Core.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.Data.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.Utils.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraBars.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraCharts.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraCharts.v9.2.UI.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraEditors.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraLayout.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\Enlace.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\PenLapiz.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\VerticalProgressBar.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\SerialBoxes.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\FilterControls.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraCharts.v9.2.UI.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraCharts.v9.2.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraLayout.v9.2.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.Data.v9.2.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\Enlace.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraBars.v9.2.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.Utils.v9.2.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\PenLapiz.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\DevExpress.XtraEditors.v9.2.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\intentotransportador.Transportador.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.AcercaDeForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticaBarForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticaLineForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticasTramosDonutForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticasForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticasTramosFisicoVsAereo.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticaVelocidadForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.InformacionForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.ListPersonaForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.MainForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.MuestraForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.PersonaForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.PrompEliminarPersonaForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.PrompMuestraAsignarForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Properties.Resources.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.SuccessMuestraAsociateForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.ViewMuestraForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.Wizard.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.csproj.GenerateResource.Cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.exe.licenses
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\Idiomas\Français.ini
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.ListMuestraForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\Interop.ShockwaveFlashObjects.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\AxInterop.ShockwaveFlashObjects.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\obj\Debug\GrafoCastle.csproj.ResolveComReference.cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\Interop.ShockwaveFlashObjects.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\GrafoCastle\bin\Debug\AxInterop.ShockwaveFlashObjects.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\GrafoCastle.exe.config
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\Interop.ShockwaveFlashObjects.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\AxInterop.ShockwaveFlashObjects.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.csproj.ResolveComReference.cache
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.exe
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.pdb
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DatabaseGrafoCastle.sdf
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\config.ini
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\Idiomas\espanol.ini
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\Idiomas\Français.ini
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\GrafoCastle.exe
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\GrafoCastle.pdb
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.Charts.v9.2.Core.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.Data.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.Utils.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraBars.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraCharts.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraCharts.v9.2.UI.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraEditors.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraLayout.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\Enlace.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\PenLapiz.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\VerticalProgressBar.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\SerialBoxes.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\FilterControls.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraCharts.v9.2.UI.xml
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraCharts.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraLayout.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.Data.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\PenLapiz.pdb
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\Enlace.pdb
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraBars.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.Utils.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\DevExpress.XtraEditors.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\Interop.ShockwaveFlashObjects.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\bin\Debug\AxInterop.ShockwaveFlashObjects.dll
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\ResolveAssemblyReference.cache
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\intentotransportador.Transportador.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.AcercaDeForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticaBarForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticaLineForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticasTramosDonutForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticasForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticasTramosFisicoVsAereo.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.EstadisticaVelocidadForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.InformacionForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.ListMuestraForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.ListPersonaForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.MainForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.MuestraForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.PersonaForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.PrompEliminarPersonaForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.PrompMuestraAsignarForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Properties.Resources.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.SuccessMuestraAsociateForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.ViewMuestraForm.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.Windows_Forms.Wizard.resources
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.csproj.GenerateResource.Cache
+D:\Desarrollo\GrafoCastle\Program\GrafoCastle\obj\Debug\GrafoCastle.exe.licenses

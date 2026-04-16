@@ -1,0 +1,524 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4DDFE425-A043-44CA-A86C-6C26A56EFC72}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GrafoCastle</RootNamespace>
+    <AssemblyName>GrafoCastle</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkSubset>
+    </TargetFrameworkSubset>
+    <ApplicationIcon>grafocastle.ico</ApplicationIcon>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <RunPostBuildEvent>OnOutputUpdated</RunPostBuildEvent>
+    <TargetZone>Custom</TargetZone>
+    <GenerateManifests>false</GenerateManifests>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <ExcludedPermissions>
+    </ExcludedPermissions>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v9.2.Core, Version=9.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v9.2, Version=9.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v9.2, Version=9.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v9.2, Version=9.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v9.2, Version=9.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v9.2.UI, Version=9.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v9.2, Version=9.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraLayout.v9.2, Version=9.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraWizard.v9.2, Version=9.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="System">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.SqlServerCe, Version=3.5.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Deployment">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Design">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Transactions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VerticalProgressBar, Version=1.0.3621.30755, Culture=neutral, processorArchitecture=MSIL" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class\Configuracion.cs" />
+    <Compile Include="Class\Presentacion.cs" />
+    <Compile Include="Class\Estadistica.cs" />
+    <Compile Include="Class\Extension.cs" />
+    <Compile Include="Class\Ini.cs" />
+    <Compile Include="Class\Lenguaje.cs" />
+    <Compile Include="Class\Start.cs" />
+    <Compile Include="Class\Tableta.cs" />
+    <Compile Include="Class\AF_FileAssociations.cs" />
+    <Compile Include="Transportador.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Transportador.Designer.cs">
+      <DependentUpon>Transportador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class\ArchivoMuestra.cs" />
+    <Compile Include="Class\Couleur.cs" />
+    <Compile Include="DatabaseGrafoCastleDataSet.cs">
+      <DependentUpon>DatabaseGrafoCastleDataSet.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DatabaseGrafoCastleDataSet.Designer.cs">
+      <DependentUpon>DatabaseGrafoCastleDataSet.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="DatabaseGrafoCastleDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DatabaseGrafoCastleDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\AcercaDeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\AcercaDeForm.Designer.cs">
+      <DependentUpon>AcercaDeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticaBarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticaBarForm.Designer.cs">
+      <DependentUpon>EstadisticaBarForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticaLineForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticaLineForm.Designer.cs">
+      <DependentUpon>EstadisticaLineForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticasTramosDonutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticasTramosDonutForm.Designer.cs">
+      <DependentUpon>EstadisticasTramosDonutForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticasForm.Designer.cs">
+      <DependentUpon>EstadisticasForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticasTramosFisicoVsAereo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticasTramosFisicoVsAereo.Designer.cs">
+      <DependentUpon>EstadisticasTramosFisicoVsAereo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticaVelocidadForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\EstadisticaVelocidadForm.Designer.cs">
+      <DependentUpon>EstadisticaVelocidadForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\InformacionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\InformacionForm.Designer.cs">
+      <DependentUpon>InformacionForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\ListMuestraForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\ListMuestraForm.Designer.cs">
+      <DependentUpon>ListMuestraForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class\Muestra.cs" />
+    <Compile Include="Windows Forms\ListPersonaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\ListPersonaForm.Designer.cs">
+      <DependentUpon>ListPersonaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class\Grafico.cs" />
+    <Compile Include="Class\Informacion.cs" />
+    <Compile Include="Windows Forms\MuestraForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\MuestraForm.Designer.cs">
+      <DependentUpon>MuestraForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class\Program.cs" />
+    <Compile Include="Windows Forms\PersonaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\PersonaForm.Designer.cs">
+      <DependentUpon>PersonaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\PrompEliminarPersonaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\PrompEliminarPersonaForm.Designer.cs">
+      <DependentUpon>PrompEliminarPersonaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\PrompMuestraAsignarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\PrompMuestraAsignarForm.Designer.cs">
+      <DependentUpon>PrompMuestraAsignarForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Transportador.resx">
+      <DependentUpon>Transportador.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\AcercaDeForm.resx">
+      <DependentUpon>AcercaDeForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\EstadisticaBarForm.resx">
+      <DependentUpon>EstadisticaBarForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\EstadisticaLineForm.resx">
+      <DependentUpon>EstadisticaLineForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\EstadisticasTramosDonutForm.resx">
+      <DependentUpon>EstadisticasTramosDonutForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\EstadisticasForm.resx">
+      <DependentUpon>EstadisticasForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\EstadisticasTramosFisicoVsAereo.resx">
+      <DependentUpon>EstadisticasTramosFisicoVsAereo.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\EstadisticaVelocidadForm.resx">
+      <DependentUpon>EstadisticaVelocidadForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\InformacionForm.resx">
+      <DependentUpon>InformacionForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\ListMuestraForm.resx">
+      <DependentUpon>ListMuestraForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\ListPersonaForm.resx">
+      <DependentUpon>ListPersonaForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\MuestraForm.resx">
+      <DependentUpon>MuestraForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\PersonaForm.resx">
+      <DependentUpon>PersonaForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\PrompEliminarPersonaForm.resx">
+      <DependentUpon>PrompEliminarPersonaForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\PrompMuestraAsignarForm.resx">
+      <DependentUpon>PrompMuestraAsignarForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\SuccessMuestraAsociateForm.resx">
+      <DependentUpon>SuccessMuestraAsociateForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\ViewMuestraForm.resx">
+      <DependentUpon>ViewMuestraForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows Forms\Wizard.resx">
+      <DependentUpon>Wizard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Class\Punto.cs" />
+    <Compile Include="Class\ObjectXMLSerializer.cs" />
+    <Compile Include="Class\Tramo.cs" />
+    <Compile Include="Class\VelocidadBar.cs" />
+    <Compile Include="Windows Forms\SuccessMuestraAsociateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\SuccessMuestraAsociateForm.Designer.cs">
+      <DependentUpon>SuccessMuestraAsociateForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\ViewMuestraForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\ViewMuestraForm.Designer.cs">
+      <DependentUpon>ViewMuestraForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows Forms\Wizard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows Forms\Wizard.Designer.cs">
+      <DependentUpon>Wizard.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DatabaseGrafoCastleDataSet.xsc">
+      <DependentUpon>DatabaseGrafoCastleDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DatabaseGrafoCastleDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DatabaseGrafoCastleDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DatabaseGrafoCastleDataSet.xss">
+      <DependentUpon>DatabaseGrafoCastleDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DatabaseGrafoCastleDataSet2.xsc">
+      <DependentUpon>DatabaseGrafoCastleDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DatabaseGrafoCastleDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DatabaseGrafoCastleDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DatabaseGrafoCastleDataSet2.xss">
+      <DependentUpon>DatabaseGrafoCastleDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="config.ini">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Idiomas\espanol.ini">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Idiomas\Français.ini">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Properties\app.manifest" />
+    <None Include="Resources\Images\estadisticas.jpeg" />
+    <None Include="Resources\Images\estadisticas1.jpeg" />
+    <None Include="Resources\Images\estadisticas2.jpeg" />
+    <None Include="Resources\Images\estadisticas3.jpeg" />
+    <None Include="Resources\Images\carpeta_mac.png" />
+    <Content Include="DatabaseGrafoCastle.sdf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\Images\estadisticas.jpg" />
+    <None Include="Resources\Images\estadisticas1.jpg" />
+    <None Include="Resources\Images\Copia de regla21.jpg" />
+    <None Include="Resources\Images\3DDoughnut.gif" />
+    <None Include="Resources\abrirMuestra_ico.png" />
+    <None Include="Resources\cerrar.png" />
+    <Content Include="grafocastle.ico" />
+    <Content Include="Resources\Dlls\AF_FileAssociations.dll" />
+    <None Include="Resources\grafocastle_file.ico" />
+    <None Include="Resources\grafocastle_logo.jpg" />
+    <Content Include="Resources\Icos\favicon2.ico" />
+    <Content Include="Resources\Icos\favicon3.ico" />
+    <None Include="Resources\Images\play_boton.jpg" />
+    <None Include="Resources\Images\info.jpeg" />
+    <None Include="Resources\Images\info2.jpeg" />
+    <None Include="Resources\Images\person-icon.jpg" />
+    <None Include="Resources\Images\regla2.jpg" />
+    <None Include="Resources\Images\grafocastle.png" />
+    <None Include="Resources\Images\grafocastle1.png" />
+    <None Include="Resources\Images\incono-en-linea-ayuda.gif" />
+    <Content Include="Resources\Dlls\VerticalProgressBar.dll" />
+    <Content Include="Resources\Images\folder.jpeg" />
+    <Content Include="Resources\Images\pluma.png" />
+    <None Include="Resources\record1.png" />
+    <None Include="Resources\record.png" />
+    <None Include="Resources\metricas.png" />
+    <None Include="Resources\Statistics.png" />
+    <None Include="Resources\Zoom2.png" />
+    <None Include="Resources\Zoom1.png" />
+    <None Include="Resources\Zoom.png" />
+    <None Include="Resources\Vista %2833%29.png" />
+    <None Include="Resources\Vista %2845%29.png" />
+    <None Include="Resources\nuevaPersona_ico.png" />
+    <None Include="Resources\listarMuestras_ico.png" />
+    <None Include="Resources\settings_ico.png" />
+    <None Include="Resources\Vista %2817%29.png" />
+    <None Include="Resources\Vista %2841%29.png" />
+    <None Include="Resources\Vista %28228%29.png" />
+    <None Include="Resources\pluma24.png" />
+    <None Include="Resources\pluma23.png" />
+    <None Include="Resources\pluma22.png" />
+    <None Include="Resources\pluma21.png" />
+    <None Include="Resources\pluma2.png" />
+    <None Include="Resources\pluma1.png" />
+    <None Include="Resources\pluma.png" />
+    <None Include="Resources\varita.jpg" />
+    <None Include="Resources\monitor2.jpg" />
+    <None Include="Resources\reglaVertical2.jpg" />
+    <None Include="Resources\reglaVertical1.JPG" />
+    <None Include="Resources\Images\wacom-bamboo.jpg" />
+    <None Include="Resources\Images\Plumas_Mercedes_opt1.jpg" />
+    <None Include="Resources\Images\Plumas_Mercedes_opt.jpg" />
+    <None Include="Resources\Images\600px-Red_x.svg.png" />
+    <None Include="Resources\Images\images.jpeg" />
+    <None Include="Resources\Images\brisadeveranolx7.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SQL.Server.Compact.3.5">
+      <Visible>False</Visible>
+      <ProductName>SQL Server Compact 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PenLapiz\PenLapiz.csproj">
+      <Project>{2A803CAE-16F1-44C4-BF6D-2CAE88CDE659}</Project>
+      <Name>PenLapiz</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WinTabDotnet\Enlace.csproj">
+      <Project>{919CD701-A1E6-455C-9EAD-B62550700138}</Project>
+      <Name>Enlace</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxShockwaveFlashObjects">
+      <Guid>{D27CDB6B-AE6D-11CF-96B8-444553540000}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="ShockwaveFlashObjects">
+      <Guid>{D27CDB6B-AE6D-11CF-96B8-444553540000}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <PropertyGroup>
+    <PostBuildEvent>if /I "$(ConfigurationName)" == "Release" Eazfuscator.NET.exe "$(TargetPath)" --msbuild-project-path "$(ProjectPath)" --msbuild-project-configuration "$(ConfigurationName)" -n --newline-flush</PostBuildEvent>
+  </PropertyGroup>
+</Project>

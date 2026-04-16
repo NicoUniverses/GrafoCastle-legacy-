@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Examples", "Examples", "{FF49D9BA-EAEC-481C-80E6-09BE370CC4C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GrafoCastle", "GrafoCastle\GrafoCastle.csproj", "{4DDFE425-A043-44CA-A86C-6C26A56EFC72}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Documentation", "Documentation", "{FC719580-EDFD-4948-9F71-692427BA84D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enlace", "WinTabDotnet\Enlace.csproj", "{919CD701-A1E6-455C-9EAD-B62550700138}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PenLapiz", "PenLapiz\PenLapiz.csproj", "{2A803CAE-16F1-44C4-BF6D-2CAE88CDE659}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DDFE425-A043-44CA-A86C-6C26A56EFC72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DDFE425-A043-44CA-A86C-6C26A56EFC72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DDFE425-A043-44CA-A86C-6C26A56EFC72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DDFE425-A043-44CA-A86C-6C26A56EFC72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{919CD701-A1E6-455C-9EAD-B62550700138}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{919CD701-A1E6-455C-9EAD-B62550700138}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{919CD701-A1E6-455C-9EAD-B62550700138}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{919CD701-A1E6-455C-9EAD-B62550700138}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A803CAE-16F1-44C4-BF6D-2CAE88CDE659}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A803CAE-16F1-44C4-BF6D-2CAE88CDE659}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A803CAE-16F1-44C4-BF6D-2CAE88CDE659}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A803CAE-16F1-44C4-BF6D-2CAE88CDE659}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(SubversionScc) = preSolution
+		Svn-Managed = True
+		Manager = AnkhSVN - Subversion Support for Visual Studio
+	EndGlobalSection
+EndGlobal

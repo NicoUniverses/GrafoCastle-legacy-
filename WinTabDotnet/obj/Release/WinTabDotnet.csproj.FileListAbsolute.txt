@@ -1,0 +1,12 @@
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\Assembly\WinTabDotnet.dll.config
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\Assembly\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\Assembly\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\WinTabDotnet\obj\Release\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\WinTabDotnet\obj\Release\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\WinTabDotnet\obj\Release\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\Assembly\WinTabDotnet.dll.config
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\Assembly\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\Assembly\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\WinTabDotnet\obj\Release\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\WinTabDotnet\obj\Release\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\WinTabDotnet\obj\Release\WinTabDotnet.pdb

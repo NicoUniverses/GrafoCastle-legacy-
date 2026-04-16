@@ -1,0 +1,24 @@
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\WinTabDotnet\bin\Debug\WinTabDotnet.dll.config
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\WinTabDotnet\bin\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\WinTabDotnet\bin\Debug\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\WinTabDotnet\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\WinTabDotnet\obj\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\WinTabDotnet\obj\Debug\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\WinTabDotnet\bin\Debug\WinTabDotnet.dll.config
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\WinTabDotnet\bin\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\WinTabDotnet\bin\Debug\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\WinTabDotnet\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\WinTabDotnet\obj\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\WinTabDotnet\obj\Debug\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Escritorio\Grafocastle10-3-2010\wintabdotnet_stable_v150\WinTabDotnet\bin\Debug\WinTabDotnet.dll.config
+C:\Documents and Settings\nixs\Escritorio\Grafocastle10-3-2010\wintabdotnet_stable_v150\WinTabDotnet\bin\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Escritorio\Grafocastle10-3-2010\wintabdotnet_stable_v150\WinTabDotnet\bin\Debug\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Escritorio\Grafocastle10-3-2010\wintabdotnet_stable_v150\WinTabDotnet\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Escritorio\Grafocastle10-3-2010\wintabdotnet_stable_v150\WinTabDotnet\obj\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Escritorio\Grafocastle10-3-2010\wintabdotnet_stable_v150\WinTabDotnet\obj\Debug\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\bin\Debug\WinTabDotnet.dll.config
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\bin\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\bin\Debug\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\obj\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\obj\Debug\WinTabDotnet.pdb

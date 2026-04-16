@@ -1,0 +1,31 @@
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\bin\Debug\PressureTest.exe.config
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\bin\Debug\PressureTest.exe
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\bin\Debug\PressureTest.pdb
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\bin\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\bin\Debug\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.Form1.resources
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.Properties.Resources.resources
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.csproj.GenerateResource.Cache
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.exe
+C:\Documents and Settings\nixs\Escritorio\wintabdotnet_stable_v150\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\bin\Debug\PressureTest.exe.config
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\bin\Debug\PressureTest.exe
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\bin\Debug\PressureTest.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\bin\Debug\WinTabDotnet.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\bin\Debug\WinTabDotnet.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.Properties.Resources.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.csproj.GenerateResource.Cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.exe
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.WindowPrincipal.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.Form2.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.ContenedorPrincipal.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.AcercaDe.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.AboutBox1.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\bin\Debug\VerticalProgressBar.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.ViewMuestraForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.PresionForm.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.MainContent.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\wintabdotnet_stable_v150\PressureTest\obj\Debug\PressureTest.MuestraForm.resources

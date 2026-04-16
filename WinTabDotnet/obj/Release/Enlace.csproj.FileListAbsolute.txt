@@ -1,0 +1,6 @@
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\Assembly\Enlace.dll.config
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\Assembly\Enlace.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\Assembly\Enlace.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\obj\Release\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\obj\Release\Enlace.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\obj\Release\Enlace.pdb

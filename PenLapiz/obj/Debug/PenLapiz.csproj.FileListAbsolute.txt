@@ -1,0 +1,36 @@
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\obj\Debug\PenLapiz.csproj.GenerateResource.Cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\PenLapiz.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\PenLapiz.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\obj\Debug\PenLapiz.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\obj\Debug\PenLapiz.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\obj\Debug\PenLapiz.frmDialog.resources
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\obj\Debug\PenLapiz.dll.licenses
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\FilterControls.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\SerialBoxes.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\DevExpress.Data.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\DevExpress.Utils.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\DevExpress.XtraBars.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\DevExpress.XtraEditors.v9.2.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\DevExpress.Data.v9.2.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\DevExpress.XtraBars.v9.2.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\DevExpress.XtraEditors.v9.2.xml
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\PenLapiz\bin\Debug\DevExpress.Utils.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\PenLapiz.dll
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\PenLapiz.pdb
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\DevExpress.Data.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\DevExpress.Utils.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\DevExpress.XtraBars.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\DevExpress.XtraEditors.v9.2.dll
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\FilterControls.dll
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\SerialBoxes.dll
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\DevExpress.Data.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\DevExpress.XtraBars.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\DevExpress.XtraEditors.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\bin\Debug\DevExpress.Utils.v9.2.xml
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\obj\Debug\ResolveAssemblyReference.cache
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\obj\Debug\PenLapiz.frmDialog.resources
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\obj\Debug\PenLapiz.csproj.GenerateResource.Cache
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\obj\Debug\PenLapiz.dll.licenses
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\obj\Debug\PenLapiz.dll
+D:\Desarrollo\GrafoCastle\Program\PenLapiz\obj\Debug\PenLapiz.pdb

@@ -1,0 +1,472 @@
+﻿<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+ <html xmlns:msxsl="urn:schemas-microsoft-com:xslt"><head><meta content="en-us" http-equiv="Content-Language" /><meta content="text/html; charset=utf-16" http-equiv="Content-Type" /><title _locID="ConversionReport0">
+          Migration Report
+        </title><style> 
+                    /* Body style, for the entire document */
+                    body
+                    {
+                        background: #F3F3F4;
+                        color: #1E1E1F;
+                        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+                        padding: 0;
+                        margin: 0;
+                    }
+
+                    /* Header1 style, used for the main title */
+                    h1
+                    {
+                        padding: 10px 0px 10px 10px;
+                        font-size: 21pt;
+                        background-color: #E2E2E2;
+                        border-bottom: 1px #C1C1C2 solid; 
+                        color: #201F20;
+                        margin: 0;
+                        font-weight: normal;
+                    }
+
+                    /* Header2 style, used for "Overview" and other sections */
+                    h2
+                    {
+                        font-size: 18pt;
+                        font-weight: normal;
+                        padding: 15px 0 5px 0;
+                        margin: 0;
+                    }
+
+                    /* Header3 style, used for sub-sections, such as project name */
+                    h3
+                    {
+                        font-weight: normal;
+                        font-size: 15pt;
+                        margin: 0;
+                        padding: 15px 0 5px 0;
+                        background-color: transparent;
+                    }
+
+                    /* Color all hyperlinks one color */
+                    a
+                    {
+                        color: #1382CE;
+                    }
+
+                    /* Table styles */ 
+                    table
+                    {
+                        border-spacing: 0 0;
+                        border-collapse: collapse;
+                        font-size: 10pt;
+                    }
+
+                    table th
+                    {
+                        background: #E7E7E8;
+                        text-align: left;
+                        text-decoration: none;
+                        font-weight: normal;
+                        padding: 3px 6px 3px 6px;
+                    }
+
+                    table td
+                    {
+                        vertical-align: top;
+                        padding: 3px 6px 5px 5px;
+                        margin: 0px;
+                        border: 1px solid #E7E7E8;
+                        background: #F7F7F8;
+                    }
+
+                    /* Local link is a style for hyperlinks that link to file:/// content, there are lots so color them as 'normal' text until the user mouse overs */
+                    .localLink
+                    {
+                        color: #1E1E1F;
+                        background: #EEEEED;
+                        text-decoration: none;
+                    }
+
+                    .localLink:hover
+                    {
+                        color: #1382CE;
+                        background: #FFFF99;
+                        text-decoration: none;
+                    }
+
+                    /* Center text, used in the over views cells that contain message level counts */ 
+                    .textCentered
+                    {
+                        text-align: center;
+                    }
+
+                    /* The message cells in message tables should take up all avaliable space */
+                    .messageCell
+                    {
+                        width: 100%;
+                    }
+
+                    /* Padding around the content after the h1 */ 
+                    #content 
+                    {
+	                    padding: 0px 12px 12px 12px; 
+                    }
+
+                    /* The overview table expands to width, with a max width of 97% */ 
+                    #overview table
+                    {
+                        width: auto;
+                        max-width: 75%; 
+                    }
+
+                    /* The messages tables are always 97% width */
+                    #messages table
+                    {
+                        width: 97%;
+                    }
+
+                    /* All Icons */
+                    .IconSuccessEncoded, .IconInfoEncoded, .IconWarningEncoded, .IconErrorEncoded
+                    {
+                        min-width:18px;
+                        min-height:18px; 
+                        background-repeat:no-repeat;
+                        background-position:center;
+                    }
+
+                    /* Success icon encoded */
+                    .IconSuccessEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconSuccess#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABcElEQVR4Xq2TsUsCURzHv15g8ZJcBWlyiYYgCIWcb9DFRRwMW5TA2c0/QEFwFkxxUQdxVlBwCYWOi6IhWgQhBLHJUCkhLr/BW8S7gvrAg+N+v8/v+x68Z8MGy+XSCyABQAXgBgHGALoASkIIDWSLeLBetdHryMjd5IxQPWT4rn1c/P7+xxp72Cs9m5SZ0Bq2vPnbPFafK2zDvmNHypdC0BPkLlQhxJsCAhQoZwdZU5mwxh720qGo8MzTxTTKZDPCx2HoVzp6lz0Q9tKhyx0kGs8Ny+TkWRKk8lCROwEduhyg9l/6lunOPSfmH3NUH6uQ0KHLAe7JYvJjevm+DAMGJHToKtigE+vwvIidxLamb8IBY9e+C5LiXREkfho3TSd06HJA13/oh6T51MTsfQbHrsMynQ5dDihFjiK8JJAU9AKIWTp76dCVN7HWHrajmUEGvyF9nkbAE6gLIS7kTUyuf2gscLoJrElZo/Mvj+nPz/kLTmfnEwP3tB0AAAAASUVORK5CYII=);
+                    }
+
+                    /* Information icon encoded */
+                    .IconInfoEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconInformation#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABHElEQVR4Xs2TsUoDQRRF7wwoziokjZUKadInhdhukR9YP8DMX1hYW+QvdsXa/QHBbcXC7W0CamWTQnclFutceIQJwwaWNLlwm5k5d94M76mmaeCrrmsLYOocY12FcxZFUeozCqKqqgYA8uevv1H6VuPxcwlfk5N92KHBxfFeCSAxxswlYAW/Xr989x/mv9gkhtyMDhcAxgzRsp7flj8B/HF1RsMXq+NZMkopaHe7lbKxQUEIGbKsYNoGn969060hZBkQex/W8oRQwsQaW2o3Ago2SVcJUzAgY3N0lTCZZm+zPS8HB51gMmS1DEYyOz9acKO1D8JWTlafKIMxdhvlfdyT94Vv5h7P8Ky7nQzACmhvKq3zk3PjW9asz9D/1oigecsioooAAAAASUVORK5CYII=);
+                    }
+
+                    /* Warning icon encoded */
+                    .IconWarningEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconWarning#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAx0lEQVR4XpWSMQ7CMAxFf4xAyBMLCxMrO8dhaBcuwdCJS3RJBw7SA/QGTCxdWJgiQYWKXJWKIXHIlyw5lqr34tQgEOdcBsCOx5yZK3hCCKdYXneQkh4pEfqzLfu+wVDSyyzFoJjfz9NB+pAF+eizx2Vruts0k15mPgvS6GYvpVtQhB61IB/dk6AF6fS4Ben0uIX5odtFe8Q/eW1KvFeH4e8khT6+gm5B+t3juyDt7n0jpe+CANTd+oTUjN/U3yVaABnSUjFz/gFq44JaVSCXeQAAAABJRU5ErkJggg==);
+                    }
+
+                    /* Error icon encoded */
+                    .IconErrorEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconError#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABQElEQVR4XqWTvUoEQRCE6wYPZUA80AfwAQz23uCMjA7MDRQEIzPBVEyNTQUFIw00vcQTTMzuAh/AxEQQT8HF/3G/oGGnEUGuoNnd6qoZuqltyKEsyzVJq5I6rnUp6SjGeGhESikzzlc1eL7opfuVbrqbU1Zw9NCgtQMaZpY0eNnaaL2fHusvTK5vKu7sjSS1Y4y3QUA6K3e3Mau5UFDyMP7tYF9o8cAHZv68vipoIJg971PZIZ5HiwdvYGGvFVFHmGmZ2MxwmQYPXubPl9Up0tfoMQGetXd6mRbvhBw+boZ6WF7Mbv1+GsHRk0fQmPAH1GfmZirbCfDJ61tw3Px8/8pZsPAG4jlVhcPgZ7adwNWBB68lkRQWFiTgFlbnLY3DGGM7izIJIyT/jjIvEJw6fdJTc6krDzh6aMwMP9bvDH4ADSsa9uSWVJkAAAAASUVORK5CYII=);
+                    }
+                 </style><script type="text/javascript" language="javascript"> 
+          
+            // Startup 
+            // Hook up the the loaded event for the document/window, to linkify the document content
+            var startupFunction = function() { linkifyElement("messages"); };
+            
+            if(window.attachEvent)
+            {
+              window.attachEvent('onload', startupFunction);
+            }
+            else if (window.addEventListener) 
+            {
+              window.addEventListener('load', startupFunction, false);
+            }
+            else 
+            {
+              document.addEventListener('load', startupFunction, false);
+            } 
+            
+            // Toggles the visibility of table rows with the specified name 
+            function toggleTableRowsByName(name)
+            {
+               var allRows = document.getElementsByTagName('tr');
+               for (i=0; i < allRows.length; i++)
+               {
+                  var currentName = allRows[i].getAttribute('name');
+                  if(!!currentName && currentName.indexOf(name) == 0)
+                  {
+                      var isVisible = allRows[i].style.display == ''; 
+                      isVisible ? allRows[i].style.display = 'none' : allRows[i].style.display = '';
+                  }
+               }
+            }
+            
+            function scrollToFirstVisibleRow(name) 
+            {
+               var allRows = document.getElementsByTagName('tr');
+               for (i=0; i < allRows.length; i++)
+               {
+                  var currentName = allRows[i].getAttribute('name');
+                  var isVisible = allRows[i].style.display == ''; 
+                  if(!!currentName && currentName.indexOf(name) == 0 && isVisible)
+                  {
+                     allRows[i].scrollIntoView(true); 
+                     return true; 
+                  }
+               }
+               
+               return false;
+            }
+            
+            // Linkifies the specified text content, replaces candidate links with html links 
+            function linkify(text)
+            {
+                 if(!text || 0 === text.length)
+                 {
+                     return text; 
+                 }
+
+                 // Find http, https and ftp links and replace them with hyper links 
+                 var urlLink = /(http|https|ftp)\:\/\/[a-zA-Z0-9\-\.]+(:[a-zA-Z0-9]*)?\/?([a-zA-Z0-9\-\._\?\,\/\\\+&%\$#\=~;\{\}])*/gi;
+                 
+                 return text.replace(urlLink, '<a href="$&">$&</a>') ;
+            }
+            
+            // Linkifies the specified element by ID
+            function linkifyElement(id)
+            {
+                var element = document.getElementById(id);
+                if(!!element)
+                {
+                  element.innerHTML = linkify(element.innerHTML); 
+                }
+            }
+            
+            function ToggleMessageVisibility(projectName)
+            {
+              if(!projectName || 0 === projectName.length)
+              {
+                return; 
+              }
+              
+              toggleTableRowsByName("MessageRowClass" + projectName);
+              toggleTableRowsByName('MessageRowHeaderShow' + projectName);
+              toggleTableRowsByName('MessageRowHeaderHide' + projectName); 
+            }
+            
+            function ScrollToFirstVisibleMessage(projectName)
+            {
+              if(!projectName || 0 === projectName.length)
+              {
+                return; 
+              }
+              
+              // First try the 'Show messages' row
+              if(!scrollToFirstVisibleRow('MessageRowHeaderShow' + projectName))
+              {
+                // Failed to find a visible row for 'Show messages', try an actual message row 
+                scrollToFirstVisibleRow('MessageRowClass' + projectName); 
+              }
+            }
+           </script></head><body><h1 _locID="ConversionReport">
+          Migration Report - GrafoCastle</h1><div id="content"><h2 _locID="OverviewTitle">Overview</h2><div id="overview"><table><tr><th></th><th _locID="ProjectTableHeader">Project</th><th _locID="PathTableHeader">Path</th><th _locID="ErrorsTableHeader">Errors</th><th _locID="WarningsTableHeader">Warnings</th><th _locID="MessagesTableHeader">Messages</th></tr><tr><td class="IconWarningEncoded" /><td><strong><a href="#Enlace">Enlace</a></strong></td><td>WinTabDotnet\Enlace.csproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#EnlaceWarning">1</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('Enlace'); return false;">6</a></td></tr><tr><td class="IconWarningEncoded" /><td><strong><a href="#Solution"><span _locID="OverviewSolutionSpan">Solution</span></a></strong></td><td>GrafoCastle.sln</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#SolutionWarning">1</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('Solution'); return false;">2</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#Documentation">Documentation</a></strong></td><td>Documentation</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#Examples">Examples</a></strong></td><td>Examples</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#GrafoCastle">GrafoCastle</a></strong></td><td>GrafoCastle\GrafoCastle.csproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('GrafoCastle'); return false;">161</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#PenLapiz">PenLapiz</a></strong></td><td>PenLapiz\PenLapiz.csproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('PenLapiz'); return false;">16</a></td></tr></table></div><h2 _locID="SolutionAndProjectsTitle">Solution and projects</h2><div id="messages"><a name="Enlace" /><h3>Enlace</h3><table><tr id="EnlaceHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="WarningRowClassEnlace"><td class="IconWarningEncoded"><a name="EnlaceWarning" /></td><td class="messageCell"><strong>WinTabDotnet\Enlace.csproj:
+        </strong><span>Your project is targeting .NET Framework 2.0 or 3.0. If your project uses assemblies requiring a newer .NET Framework, your project will fail to build. You can change the .NET Framework version by clicking Properties on the project menu and then selecting a new version in the '.NET Framework' dropdown box. (In Visual Basic, this is located on the Compile tab by clicking the 'Advanced Compiler Options...' button.)</span></td></tr><tr name="MessageRowHeaderShowEnlace"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="EnlaceMessage" onclick="ToggleMessageVisibility('Enlace'); return false;">
+          Show 6 additional messages
+        </a></td></tr><tr name="MessageRowClassEnlace" style="display: none"><td class="IconInfoEncoded"><a name="EnlaceMessage" /></td><td class="messageCell"><strong>WinTabDotnet\Enlace.csproj:
+        </strong><span>Project file successfully backed up as C:\Users\Legion\Desktop\Program\Backup\WinTabDotnet\Enlace.csproj</span></td></tr><tr name="MessageRowClassEnlace" style="display: none"><td class="IconInfoEncoded"><a name="EnlaceMessage" /></td><td class="messageCell"><strong>WinTabDotnet\WinTabDotnet.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\WinTabDotnet\WinTabDotnet.cs</span></td></tr><tr name="MessageRowClassEnlace" style="display: none"><td class="IconInfoEncoded"><a name="EnlaceMessage" /></td><td class="messageCell"><strong>WinTabDotnet\Properties\AssemblyInfo.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\WinTabDotnet\Properties\AssemblyInfo.cs</span></td></tr><tr name="MessageRowClassEnlace" style="display: none"><td class="IconInfoEncoded"><a name="EnlaceMessage" /></td><td class="messageCell"><strong>WinTabDotnet\app.config:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\WinTabDotnet\app.config</span></td></tr><tr name="MessageRowClassEnlace" style="display: none"><td class="IconInfoEncoded"><a name="EnlaceMessage" /></td><td class="messageCell"><strong>WinTabDotnet\Enlace.csproj:
+        </strong><span>Project migrated successfully</span></td></tr><tr name="MessageRowClassEnlace" style="display: none"><td class="IconInfoEncoded"><a name="EnlaceMessage" /></td><td class="messageCell"><strong>WinTabDotnet\app.config:
+        </strong><span>File migrated successfully. All &lt;supportedRuntime&gt; and &lt;requiredRuntime&gt; tags were removed to enable the project to build and run with Visual Studio 2005.</span></td></tr><tr style="display: none" name="MessageRowHeaderHideEnlace"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="EnlaceMessage" onclick="ToggleMessageVisibility('Enlace'); return false;">
+          Hide 6 additional messages
+        </a></td></tr></table><a name="Solution" /><h3 _locID="ProjectDisplayNameHeader">Solution</h3><table><tr id="SolutionHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="WarningRowClassSolution"><td class="IconWarningEncoded"><a name="SolutionWarning" /></td><td class="messageCell"><strong>GrafoCastle.sln:
+        </strong><span>Visual Studio needs to make non-functional changes to this project in order to enable the project to open in released versions of Visual Studio newer than Visual Studio 2010 SP1 without impacting project behavior.</span></td></tr><tr name="MessageRowHeaderShowSolution"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="SolutionMessage" onclick="ToggleMessageVisibility('Solution'); return false;">
+          Show 2 additional messages
+        </a></td></tr><tr name="MessageRowClassSolution" style="display: none"><td class="IconInfoEncoded"><a name="SolutionMessage" /></td><td class="messageCell"><strong>GrafoCastle.sln:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle.sln</span></td></tr><tr name="MessageRowClassSolution" style="display: none"><td class="IconInfoEncoded"><a name="SolutionMessage" /></td><td class="messageCell"><strong>GrafoCastle.sln:
+        </strong><span>Solution migrated successfully</span></td></tr><tr style="display: none" name="MessageRowHeaderHideSolution"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="SolutionMessage" onclick="ToggleMessageVisibility('Solution'); return false;">
+          Hide 2 additional messages
+        </a></td></tr></table><a name="Documentation" /><h3>Documentation</h3><table><tr id="DocumentationHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr><td class="IconInfoEncoded" /><td class="messageCell" _locID="NoMessagesRow">Documentation logged no messages.
+                  </td></tr></table><a name="Examples" /><h3>Examples</h3><table><tr id="ExamplesHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr><td class="IconInfoEncoded" /><td class="messageCell" _locID="NoMessagesRow">Examples logged no messages.
+                  </td></tr></table><a name="GrafoCastle" /><h3>GrafoCastle</h3><table><tr id="GrafoCastleHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="MessageRowHeaderShowGrafoCastle"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="GrafoCastleMessage" onclick="ToggleMessageVisibility('GrafoCastle'); return false;">
+          Show 161 additional messages
+        </a></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\GrafoCastle.csproj:
+        </strong><span>Project file successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\GrafoCastle.csproj</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\GrafoCastle.csproj.user:
+        </strong><span>Project user file successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\GrafoCastle.csproj.user</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Configuracion.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Configuracion.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Presentacion.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Presentacion.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Estadistica.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Estadistica.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Extension.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Extension.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Ini.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Ini.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Lenguaje.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Lenguaje.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Start.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Start.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Tableta.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Tableta.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\AF_FileAssociations.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\AF_FileAssociations.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Transportador.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Transportador.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Transportador.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Transportador.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\ArchivoMuestra.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\ArchivoMuestra.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Couleur.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Couleur.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastleDataSet.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastleDataSet.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastleDataSet.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastleDataSet.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastleDataSet2.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastleDataSet2.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\AcercaDeForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\AcercaDeForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\AcercaDeForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\AcercaDeForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticaBarForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticaBarForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticaBarForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticaBarForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticaLineForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticaLineForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticaLineForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticaLineForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticasTramosDonutForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticasTramosDonutForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticasTramosDonutForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticasTramosDonutForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticasForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticasForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticasForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticasForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticasTramosFisicoVsAereo.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticasTramosFisicoVsAereo.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticasTramosFisicoVsAereo.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticasTramosFisicoVsAereo.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticaVelocidadForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticaVelocidadForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticaVelocidadForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticaVelocidadForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\InformacionForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\InformacionForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\InformacionForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\InformacionForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\ListMuestraForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\ListMuestraForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\ListMuestraForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\ListMuestraForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Muestra.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Muestra.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\ListPersonaForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\ListPersonaForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\ListPersonaForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\ListPersonaForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\MainForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\MainForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\MainForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\MainForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Grafico.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Grafico.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Informacion.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Informacion.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\MuestraForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\MuestraForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\MuestraForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\MuestraForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Program.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Program.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\PersonaForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\PersonaForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\PersonaForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\PersonaForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\PrompEliminarPersonaForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\PrompEliminarPersonaForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\PrompEliminarPersonaForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\PrompEliminarPersonaForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\PrompMuestraAsignarForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\PrompMuestraAsignarForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\PrompMuestraAsignarForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\PrompMuestraAsignarForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Properties\AssemblyInfo.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Properties\AssemblyInfo.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Properties\Resources.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Properties\Resources.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Properties\Settings.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Properties\Settings.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Punto.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Punto.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\ObjectXMLSerializer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\ObjectXMLSerializer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\Tramo.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\Tramo.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Class\VelocidadBar.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Class\VelocidadBar.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\SuccessMuestraAsociateForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\SuccessMuestraAsociateForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\SuccessMuestraAsociateForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\SuccessMuestraAsociateForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\ViewMuestraForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\ViewMuestraForm.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\ViewMuestraForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\ViewMuestraForm.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\Wizard.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\Wizard.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\Wizard.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\Wizard.Designer.cs</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\app.config:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\app.config</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Properties\Settings.settings:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Properties\Settings.settings</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastleDataSet.xsc:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastleDataSet.xsc</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastleDataSet.xsd:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastleDataSet.xsd</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastleDataSet.xss:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastleDataSet.xss</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastleDataSet2.xsc:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastleDataSet2.xsc</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastleDataSet2.xsd:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastleDataSet2.xsd</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastleDataSet2.xss:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastleDataSet2.xss</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\config.ini:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\config.ini</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Idiomas\espanol.ini:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Idiomas\espanol.ini</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Idiomas\Français.ini:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Idiomas\Français.ini</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Properties\app.manifest:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Properties\app.manifest</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\estadisticas.jpeg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\estadisticas.jpeg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\estadisticas1.jpeg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\estadisticas1.jpeg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\estadisticas2.jpeg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\estadisticas2.jpeg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\estadisticas3.jpeg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\estadisticas3.jpeg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\carpeta_mac.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\carpeta_mac.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\estadisticas.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\estadisticas.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\estadisticas1.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\estadisticas1.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\Copia de regla21.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\Copia de regla21.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\3DDoughnut.gif:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\3DDoughnut.gif</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\abrirMuestra_ico.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\abrirMuestra_ico.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\cerrar.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\cerrar.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\grafocastle_file.ico:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\grafocastle_file.ico</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\grafocastle_logo.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\grafocastle_logo.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\play_boton.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\play_boton.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\info.jpeg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\info.jpeg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\info2.jpeg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\info2.jpeg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\person-icon.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\person-icon.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\regla2.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\regla2.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\grafocastle.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\grafocastle.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\grafocastle1.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\grafocastle1.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\incono-en-linea-ayuda.gif:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\incono-en-linea-ayuda.gif</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\record1.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\record1.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\record.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\record.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\metricas.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\metricas.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Statistics.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Statistics.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Zoom2.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Zoom2.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Zoom1.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Zoom1.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Zoom.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Zoom.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Vista (33).png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Vista (33).png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Vista (45).png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Vista (45).png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\nuevaPersona_ico.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\nuevaPersona_ico.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\listarMuestras_ico.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\listarMuestras_ico.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\settings_ico.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\settings_ico.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Vista (17).png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Vista (17).png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Vista (41).png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Vista (41).png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Vista (228).png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Vista (228).png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\pluma24.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\pluma24.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\pluma23.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\pluma23.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\pluma22.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\pluma22.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\pluma21.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\pluma21.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\pluma2.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\pluma2.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\pluma1.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\pluma1.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\pluma.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\pluma.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\varita.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\varita.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\monitor2.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\monitor2.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\reglaVertical2.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\reglaVertical2.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\reglaVertical1.JPG:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\reglaVertical1.JPG</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\wacom-bamboo.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\wacom-bamboo.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\Plumas_Mercedes_opt1.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\Plumas_Mercedes_opt1.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\Plumas_Mercedes_opt.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\Plumas_Mercedes_opt.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\600px-Red_x.svg.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\600px-Red_x.svg.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\images.jpeg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\images.jpeg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\brisadeveranolx7.jpg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\brisadeveranolx7.jpg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\DatabaseGrafoCastle.sdf:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\DatabaseGrafoCastle.sdf</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\grafocastle.ico:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\grafocastle.ico</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Dlls\AF_FileAssociations.dll:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Dlls\AF_FileAssociations.dll</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Icos\favicon2.ico:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Icos\favicon2.ico</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Icos\favicon3.ico:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Icos\favicon3.ico</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Dlls\VerticalProgressBar.dll:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Dlls\VerticalProgressBar.dll</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\folder.jpeg:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\folder.jpeg</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Resources\Images\pluma.png:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Resources\Images\pluma.png</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Properties\licenses.licx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Properties\licenses.licx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Transportador.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Transportador.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\AcercaDeForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\AcercaDeForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticaBarForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticaBarForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticaLineForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticaLineForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticasTramosDonutForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticasTramosDonutForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticasForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticasForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticasTramosFisicoVsAereo.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticasTramosFisicoVsAereo.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\EstadisticaVelocidadForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\EstadisticaVelocidadForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\InformacionForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\InformacionForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\ListMuestraForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\ListMuestraForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\ListPersonaForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\ListPersonaForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\MainForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\MainForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\MuestraForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\MuestraForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\PersonaForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\PersonaForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\PrompEliminarPersonaForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\PrompEliminarPersonaForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\PrompMuestraAsignarForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\PrompMuestraAsignarForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Properties\Resources.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Properties\Resources.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\SuccessMuestraAsociateForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\SuccessMuestraAsociateForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\ViewMuestraForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\ViewMuestraForm.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\Windows Forms\Wizard.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\GrafoCastle\Windows Forms\Wizard.resx</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\GrafoCastle.csproj:
+        </strong><span>Project migrated successfully</span></td></tr><tr name="MessageRowClassGrafoCastle" style="display: none"><td class="IconInfoEncoded"><a name="GrafoCastleMessage" /></td><td class="messageCell"><strong>GrafoCastle\app.config:
+        </strong><span>File migrated successfully. All &lt;supportedRuntime&gt; and &lt;requiredRuntime&gt; tags were removed to enable the project to build and run with Visual Studio 2005.</span></td></tr><tr style="display: none" name="MessageRowHeaderHideGrafoCastle"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="GrafoCastleMessage" onclick="ToggleMessageVisibility('GrafoCastle'); return false;">
+          Hide 161 additional messages
+        </a></td></tr></table><a name="PenLapiz" /><h3>PenLapiz</h3><table><tr id="PenLapizHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="MessageRowHeaderShowPenLapiz"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="PenLapizMessage" onclick="ToggleMessageVisibility('PenLapiz'); return false;">
+          Show 16 additional messages
+        </a></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\PenLapiz.csproj:
+        </strong><span>Project file successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\PenLapiz.csproj</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\Encryption.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\Encryption.cs</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\FileReadWrite.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\FileReadWrite.cs</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\Ini.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\Ini.cs</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\Properties\AssemblyInfo.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\Properties\AssemblyInfo.cs</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\RegistroForm.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\RegistroForm.cs</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\RegistroForm.Designer.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\RegistroForm.Designer.cs</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\SystemInfo.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\SystemInfo.cs</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\TrialMaker.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\TrialMaker.cs</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\Validar.cs:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\Validar.cs</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\Resources\FilterControls.dll:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\Resources\FilterControls.dll</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\Resources\SerialBoxes.dll:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\Resources\SerialBoxes.dll</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\Properties\licenses.licx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\Properties\licenses.licx</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\RegistroForm.resx:
+        </strong><span>File successfully backed up as C:\Users\Legion\Desktop\Program\Backup\PenLapiz\RegistroForm.resx</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\PenLapiz.csproj:
+        </strong><span>Project migrated successfully</span></td></tr><tr name="MessageRowClassPenLapiz" style="display: none"><td class="IconInfoEncoded"><a name="PenLapizMessage" /></td><td class="messageCell"><strong>PenLapiz\PenLapiz.csproj:
+        </strong><span>Scan complete: Migration not required for project files.</span></td></tr><tr style="display: none" name="MessageRowHeaderHidePenLapiz"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="PenLapizMessage" onclick="ToggleMessageVisibility('PenLapiz'); return false;">
+          Hide 16 additional messages
+        </a></td></tr></table></div></div></body></html>

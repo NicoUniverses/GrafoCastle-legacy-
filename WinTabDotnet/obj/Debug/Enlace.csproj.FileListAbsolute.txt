@@ -1,0 +1,12 @@
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\bin\Debug\Enlace.dll.config
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\bin\Debug\Enlace.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\bin\Debug\Enlace.pdb
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\obj\Debug\Enlace.dll
+C:\Documents and Settings\nixs\Mis documentos\Visual Studio 2008\Projects\Grafocastle\WinTabDotnet\obj\Debug\Enlace.pdb
+D:\Desarrollo\GrafoCastle\Program\WinTabDotnet\bin\Debug\Enlace.dll.config
+D:\Desarrollo\GrafoCastle\Program\WinTabDotnet\bin\Debug\Enlace.dll
+D:\Desarrollo\GrafoCastle\Program\WinTabDotnet\bin\Debug\Enlace.pdb
+D:\Desarrollo\GrafoCastle\Program\WinTabDotnet\obj\Debug\ResolveAssemblyReference.cache
+D:\Desarrollo\GrafoCastle\Program\WinTabDotnet\obj\Debug\Enlace.dll
+D:\Desarrollo\GrafoCastle\Program\WinTabDotnet\obj\Debug\Enlace.pdb
