@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GrafoCastle | Software Profesional de Análisis Grafológico</title>
+<meta name="description" content="GrafoCastle: primer sistema profesional de análisis grafológico de Latinoamérica para el mundo. Captura y análisis de escritura con tableta digitalizadora.">
+<link rel="icon" href="img/favicon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#d9dde2 linear-gradient(#b9c0c8,#e8ebee 420px) no-repeat;font:13px/1.6 Verdana,Tahoma,Arial,sans-serif;color:#333}
+a{color:#1f5fa8}
+#wrap{max-width:980px;margin:18px auto 30px;background:#fff;border:1px solid #9aa3ad;box-shadow:0 0 14px rgba(0,0,0,.25)}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 24px;background:#fff;border-bottom:1px solid #c9ced4}
+header img{width:300px;max-width:60%;height:auto}
+header .tag{font:italic 15px Georgia,serif;color:#555;text-align:right}
+nav{background:linear-gradient(#4a5563,#232a33);border-bottom:3px solid #8f9aa6;display:flex;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;padding:10px 18px;font-weight:bold;font-size:12px;border-right:1px solid #11161c;text-shadow:0 -1px 0 #000}
+nav a:hover{background:linear-gradient(#6b7786,#3a4450)}
+.hero{display:flex;gap:24px;align-items:center;padding:26px;background:linear-gradient(#f7f8f9,#e3e7eb);border-bottom:1px solid #c9ced4}
+.hero h1{margin:0 0 8px;font:bold 26px Georgia,serif;color:#1b2a3a}
+.hero p{margin:0 0 10px;font-size:14px}
+.hero img{width:320px;max-width:42%;border:1px solid #c9ced4;background:#fff}
+.btn{display:inline-block;padding:8px 18px;background:linear-gradient(#5d8fd0,#2a5ea6);color:#fff;text-decoration:none;font-weight:bold;border-radius:4px;border:1px solid #1d4a87;margin-right:8px}
+.cols{display:flex;gap:0}
+main{flex:1;padding:6px 26px 20px}
+aside{width:260px;background:#f1f3f5;border-left:1px solid #d5dade;padding:16px}
+h2{font:bold 19px Georgia,serif;color:#1b2a3a;border-bottom:2px solid #c9ced4;padding-bottom:4px;margin:26px 0 12px}
+h3{font-size:13px;color:#2a5ea6;margin:0 0 4px}
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.f{display:flex;gap:12px;border:1px solid #dde1e5;padding:10px;background:#fbfbfc}
+.f img{width:64px;height:64px;object-fit:contain;flex:none}
+.f p{margin:0;font-size:12px}
+ul.box{margin:0;padding-left:18px}
+.side h4{margin:0 0 6px;background:linear-gradient(#4a5563,#232a33);color:#fff;padding:5px 8px;font-size:12px}
+.side{margin-bottom:18px;background:#fff;border:1px solid #d5dade}
+.side div{padding:8px 10px;font-size:12px}
+.side img{width:100%;display:block}
+table{border-collapse:collapse;width:100%;font-size:12px}
+td{border:1px solid #dde1e5;padding:6px 8px;vertical-align:top}
+td:first-child{width:90px;font-weight:bold;color:#1b2a3a;background:#f5f6f8}
+blockquote{margin:0;padding:10px 14px;background:#fffbe6;border:1px solid #eadf9f;font-style:italic}
+footer{background:#232a33;color:#c9ced4;font-size:11px;padding:12px 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{color:#fff}
+@media(max-width:760px){.cols{flex-direction:column}aside{width:auto;border-left:0;border-top:1px solid #d5dade}.feat{grid-template-columns:1fr}.hero{flex-direction:column}.hero img{max-width:100%}header{flex-direction:column}header .tag{text-align:center}}
+</style>
+</head>
+<body>
+<div id="wrap">
+<header>
+  <a href="#inicio"><img src="img/logo.jpg" alt="GrafoCastle"></a>
+  <div class="tag">Software Profesional de<br>Análisis Grafológico</div>
+</header>
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#producto">Producto</a>
+  <a href="#funciona">¿Cómo funciona?</a>
+  <a href="#caracteristicas">Características</a>
+  <a href="#deluxe">Deluxe Edition</a>
+  <a href="#prensa">Prensa</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero" id="inicio">
+  <div>
+    <h1>Primer Sistema Profesional de Análisis Grafológico de Latinoamérica para el Mundo</h1>
+    <p>Sistema profesional de análisis grafológico que permite tomar muestras de cuerpos de escritura, reconstruirlos en el tiempo, realizar complejos análisis y acceder a la medición de magnitudes adicionales que mediante los medios tradicionales (en papel) no son posibles de apreciar.</p>
+    <p><a class="btn" href="#deluxe">Deluxe Edition</a><a class="btn" href="#contacto">Contacto</a></p>
+  </div>
+  <img src="img/tableta.jpg" alt="Tableta digitalizadora y lápiz">
+</section>
+
+<div class="cols">
+<main>
+  <h2 id="producto">El software</h2>
+  <p>GrafoCastle es un software profesional para la captura y procesamiento de cuerpos de escritura. Se conecta a una tableta táctil y captura una muestra de escritura. Luego puede reproducirla y analizarla con múltiples herramientas, y realizar cálculos y estadísticas avanzadas para obtener aún más información sobre la muestra tomada, todo en una interfaz simple, fácil de usar y robusta.</p>
+  <p>El análisis de la escritura se realiza principalmente en papel, y en papel se pierden muchos datos sobre cómo fue realizada realmente la escritura. GrafoCastle fue creado en comunión con grafólogos y programadores que aportaron ideas, conocimiento y formas de procesar los datos. Es una herramienta usada tanto en <b>grafología</b> como en <b>recursos humanos</b>.</p>
+
+  <h2 id="funciona">¿Cómo funciona?</h2>
+  <p>Una tableta digitalizadora, con su lápiz especialmente diseñado, es sensible al movimiento y a la presión. Así la escritura se convierte en paquetes digitales que contienen toda la información en tiempo real: <b>presión, coordenadas X e Y, tiempo</b>.</p>
+  <p>GrafoCastle captura y procesa esos paquetes para reconstruir la escritura completa con mayor fidelidad, y suma datos que en papel se pierden: la presión, el tiempo, la <b>trayectoria aérea de la mano</b> y la reconstrucción del proceso de escritura.</p>
+  <blockquote>Cada muestra se guarda en un archivo .gst de aprox. 500 KB que puede copiarse, enviarse por e-mail o archivarse sin que se deteriore jamás. En un CD caben unas 1.400 muestras digitales. ¿Cuántas hojas de papel necesitaría?</blockquote>
+
+  <h2 id="caracteristicas">Características</h2>
+  <div class="feat">
+    <div class="f"><img src="img/captura.jpg" alt=""><div><h3>Captura de muestras</h3><p>Iniciar y detener la captura con un clic. GrafoCastle descarta el tiempo previo y posterior a la escritura para trabajar con comodidad.</p></div></div>
+    <div class="f"><img src="img/muestras.jpg" alt=""><div><h3>Reproducción y control</h3><p>Play, pausa, avance y retroceso paso a paso, velocidad real, acelerada o ralentizada. Gradiente de presión, trayectoria aérea, guía y análisis por unidad.</p></div></div>
+    <div class="f"><img src="img/zoom.jpg" alt=""><div><h3>Zoom</h3><p>Zoom completo sobre el lienzo o en la ventana de mini zoom, combinables para comparar dos partes clave de la escritura a la vez.</p></div></div>
+    <div class="f"><img src="img/metricas.jpg" alt=""><div><h3>Métricas</h3><p>Reglas horizontales y verticales para medir alturas y anchos, y transportador para medir ángulos y dimensión.</p></div></div>
+    <div class="f"><img src="img/estadisticas.jpg" alt=""><div><h3>Estadísticas</h3><p>Por unidad: trazo físico y vuelo aéreo, velocidad (cm/s), presión media y máxima, y longitud de la escritura, en gráficos de torta y de barras.</p></div></div>
+    <div class="f"><img src="img/personas.jpg" alt=""><div><h3>Personas y documentación</h3><p>Asocie muestras a personas, agregue observaciones y conclusiones, y exporte la muestra y el gráfico de presión como imagen para sus informes.</p></div></div>
+    <div class="f"><img src="img/monitor.jpg" alt=""><div><h3>Calibración de monitor</h3><p>Ingresando las medidas físicas del monitor, la muestra se ve fiel al original, sin distorsiones, en cualquier resolución.</p></div></div>
+    <div class="f"><img src="img/config.jpg" alt=""><div><h3>Llave USB de licencia</h3><p>Una llave USB personal protege la licencia contra la piratería y resguarda la información sensible cargada.</p></div></div>
+  </div>
+
+  <h2 id="deluxe">GrafoCastle Deluxe Edition</h2>
+  <p>La edición completa, lista para empezar a trabajar. Contiene:</p>
+  <ul class="box">
+    <li>Software GrafoCastle Deluxe Edition</li>
+    <li>Tableta digitalizadora</li>
+    <li>Lápiz digitalizador</li>
+    <li>Manual de usuario</li>
+    <li>Live USB</li>
+    <li>Papel químico</li>
+  </ul>
+  <h2>Requerimientos</h2>
+  <table>
+    <tr><td>Sistema</td><td>Windows XP, Vista o Windows 7</td></tr>
+    <tr><td>Puertos</td><td>2 puertos USB libres (tableta y llave de licencia)</td></tr>
+    <tr><td>Otros</td><td>Lectora de CD. Se instala Microsoft .NET, los drivers de la tableta Wacom y GrafoCastle, en ese orden.</td></tr>
+    <tr><td>Idiomas</td><td>Español y francés</td></tr>
+  </table>
+
+  <h2 id="prensa">Prensa y reconocimientos</h2>
+  <table>
+    <tr><td>2010</td><td>Finalista del <b>Concurso Nacional de Innovaciones Innovar 2010</b>, publicado en el Catálogo Innovar (pág. 176). <a href="https://www.innovar.mincyt.gob.ar/catalogos/catalogo_innovar_2010.pdf" target="_blank" rel="noopener">Ver catálogo</a></td></tr>
+    <tr><td>2010</td><td>Admitido en <b>Baitec</b>, la incubadora de empresas de base tecnológica del Gobierno de la Ciudad de Buenos Aires (Expediente N° 993816/2010). <a href="https://documentosboletinoficial.buenosaires.gob.ar/publico/20110504.pdf" target="_blank" rel="noopener">Boletín Oficial CABA N° 3656, 04/05/2011</a></td></tr>
+    <tr><td>2010</td><td>Presentado en el Simposio Internacional de Grafología de Brasil.</td></tr>
+    <tr><td>Prensa</td><td><a href="https://www.cronista.com/infotechnology/historico-it/636293.html" target="_blank" rel="noopener">El Cronista / Infotechnology</a></td></tr>
+  </table>
+  <p>GrafoCastle se comercializó en Argentina, Venezuela, Chile, Bolivia y Paraguay.</p>
+</main>
+
+<aside>
+  <div class="side"><h4>GrafoCastle</h4><img src="img/pluma.jpg" alt="Pluma"><div>Desarrollado en Buenos Aires por Nicolás Veiga Palacios.</div></div>
+  <div class="side"><h4>Soporte</h4><div>¿Dudas, críticas o sugerencias? Escríbanos a <a href="mailto:soporte@grafocastle.com">soporte@grafocastle.com</a>.<br><br><i>GrafoCastle lo hacemos entre todos.</i></div></div>
+  <div class="side"><h4>Novedades</h4><div><b>Innovar 2010:</b> GrafoCastle, finalista del Concurso Nacional de Innovaciones.<br><br><b>Baitec:</b> GrafoCastle ingresa a la incubadora de empresas tecnológicas de la Ciudad de Buenos Aires.</div></div>
+</aside>
+</div>
+
+<section id="contacto" style="padding:0 26px 22px">
+  <h2>Contacto</h2>
+  <p>Ciudad Autónoma de Buenos Aires, Argentina<br>
+  Ventas: <a href="mailto:nvp@grafocastle.com">nvp@grafocastle.com</a> &nbsp;·&nbsp; Soporte: <a href="mailto:soporte@grafocastle.com">soporte@grafocastle.com</a></p>
+</section>
+
+<footer>
+  <span>© GrafoCastle® · Software Profesional de Análisis Grafológico</span>
+  <span><a href="https://nicolasveigapalacios.com" target="_blank" rel="noopener">Nicolás E. Veiga Palacios</a> · <i>Creating the impossible™</i></span>
+</footer>
+</div>
+</body>
+</html>
